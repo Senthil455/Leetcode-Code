@@ -8,8 +8,8 @@
 Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Directed Acyclic Graph
 
 ### 🚀 Performance
-- **Runtime:** 41 ms
-- **Memory:** 37.2 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
