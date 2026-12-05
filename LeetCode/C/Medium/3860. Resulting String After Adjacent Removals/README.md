@@ -8,8 +8,8 @@
 String, Stack, Simulation
 
 ### 🚀 Performance
-- **Runtime:** 26 ms
-- **Memory:** 24.7 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
