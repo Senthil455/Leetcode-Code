@@ -8,7 +8,7 @@
 Array, Prefix Sum
 
 ### 🚀 Performance
-- **Runtime:** 7 ms
+- **Runtime:** 86 ms
 - **Memory:** 21.8 MB
 
 ---
