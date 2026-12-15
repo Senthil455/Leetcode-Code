@@ -8,8 +8,8 @@
 Array, Depth-First Search, Breadth-First Search, Matrix
 
 ### 🚀 Performance
-- **Runtime:** 13 ms
-- **Memory:** 58.5 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
