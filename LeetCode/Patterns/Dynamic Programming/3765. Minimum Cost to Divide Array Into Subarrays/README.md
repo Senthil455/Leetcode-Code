@@ -8,8 +8,8 @@
 Array, Dynamic Programming, Prefix Sum, Li Chao Tree
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 51 ms
+- **Memory:** 49.8 MB
 
 ---
 
