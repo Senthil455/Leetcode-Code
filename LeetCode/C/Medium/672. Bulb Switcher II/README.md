@@ -8,8 +8,8 @@
 Math, Bit Manipulation, Depth-First Search, Breadth-First Search
 
 ### 🚀 Performance
-- **Runtime:** 0 ms
-- **Memory:** 8.2 MB
+- **Runtime:** 1 ms
+- **Memory:** 8.4 MB
 
 ---
 
